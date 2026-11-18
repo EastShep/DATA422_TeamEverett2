@@ -1,0 +1,24 @@
+Field Name,Description,Data Type,Data Format,Field Size,Example,Levels
+year,"Year of the recorded data, YYYY format",int64,YYYY,4,2022,2022-2026
+month,"Month of the recorded data, MM format (1-12)",int64,MM,2,1,1-12
+carrier,Code assigned by US DOT to identify a unique airline carrier.,object, ,2,AA,Valid two character airline carrier code 
+carrier_name,The name of airline operating a specific U.S. Department of Transportation certificate.,object, ,50,Air Wisconsin Airlines Corp,Valid carrier names
+airport,"A three character alpha-numeric code, Airport Code",object, ,3,SEA,Valid threee character airport code
+airport_name,Airports names,object, ,100,"Seattle, WA: Seattle/Tacoma International",Valid Airport names
+arr_flights,Arrival Flights,float64,NNNNNN,6,3025,? 0
+arr_del15,Arrival Delay Indicator (15 mins or more)… Arrival delay = Actual arrival time - Schedule arrival time,float64,NNNNNN,6,73,? 0
+carrier_ct,Number of delays due to carrier(airline),float64,NNNNN.NN,8,13.23,? 0
+weather_ct,Number of delays due to weather,float64,NNNNN.NN,8,53.49,? 0
+nas_ct,Number of delays due to National Air System (NAS),float64,NNNNN.NN,8,10.79,? 0
+security_ct,Number of delays due to Security,float64,NNNNN.NN,8,13.36,? 0
+late_aircraft_ct,Number of delays due to a late aircraft,float64,NNNNN.NN,8,791.05,? 0
+arr_cancelled,Number of canceled arriving flights,float64,NNNNNN,6,247,? 0
+arr_diverted,Number of diverted (different destination) arriving flights,float64,NNNNNN,6,220,? 0
+arr_delay,"Arrival Time = Scheduled time - Actual arrival time, early arrivals are shown as negative numbers",float64,-NNNNNNNN,9,450182,can be negative
+carrier_delay,"carrier delays, in minutes",float64,NNNNNNNN,8,1693,? 0 minutes
+weather_delay,"weather delays, in minutes",float64,NNNNNNNN,8,939,? 0 minutes
+nas_delay,"NAS delays, in minutes",float64,NNNNNNNN,8,1150,? 0 minutes
+security_delay,"Security delay, in minutes",float64,NNNNNNNN,8,182,? 0 minutes
+late_aircraft_delay,"late aircraft delays, in minutes",float64,NNNNNNNN,8,10798,? 0 minutes
+,,,,,,
+,,,,,,
