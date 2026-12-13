@@ -1,6 +1,0 @@
-shiny
-pandas
-numpy
-matplotlib
-statsmodels
-scikit-learn
